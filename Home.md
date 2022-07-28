@@ -1,5 +1,5 @@
 #  **DiscordMC**
-![](https://i.imgur.com/n1XnYvu.png)
+![](https://i.imgur.com/n0gjAme.png)
 ##### DiscordMc allows you to synchronize your minecraft server with your discord server.
 
 >If you have any suggestions/questions please contact BORBI#2685
