@@ -5,4 +5,4 @@
 >If you have any suggestions/questions please contact BORBI#2685
 #
 ## Download plugin!
-[Download](https://github.com/Norbit4/SimpleWorldAPI/wiki/Download-plugin "Click")
+[Download](https://github.com/Norbit4/DiscordMc/wiki/Download-plugin "Click")
