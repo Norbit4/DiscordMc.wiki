@@ -5,6 +5,7 @@
 * [Configuration][configuration]
 ## Sync
 * [Sync accounts][sync accounts]
+* [Discord profiles][discord profiles]
 ## Modules
 * [Console module][console module]
 * [Info module][info module]
@@ -19,3 +20,4 @@
 [console module]:https://github.com/Norbit4/DiscordMc/wiki/Cosole-module
 [info module]:https://github.com/Norbit4/DiscordMc/wiki/Info-module
 [chat module]:https://github.com/Norbit4/DiscordMc/wiki/Chat-module
+[discord profiles]:https://github.com/Norbit4/DiscordMc/wiki/Discord-profiles
