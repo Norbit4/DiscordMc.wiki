@@ -10,7 +10,7 @@
 #
 ### How works this module?
 
-command: /discordmc chat [channel]
+command: **/discordmc chat** [channel]
 
 channels type:
 
@@ -20,13 +20,13 @@ channels type:
 #
 How to send a message to discord channel?
 
-1. Type /discordmc chat dc
+1. Type ***/discordmc*** chat dc
 
 ![image](https://user-images.githubusercontent.com/46154743/181914223-adde4bb6-0fa7-4a13-b031-e3b698e6e9b6.png)
 
 ![image](https://user-images.githubusercontent.com/46154743/181914243-4ce11023-0be8-4a24-b3b4-fe601e7fd2d3.png)
 
-2. Send message!  
+2. **Send message!**  
 
 - mc chat:
 
@@ -38,7 +38,7 @@ How to send a message to discord channel?
 
 >note: Only people with the "dc channel enabled" can see messages sent from discord!
 
-3. Back to normal chat
+3. **Back to normal chat**
 
 - mc chat:
 
