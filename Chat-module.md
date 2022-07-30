@@ -28,11 +28,11 @@ How to send a message to discord channel?
 
 2. Send message!  
 
-mc chat:
+- mc chat:
 
 ![image](https://user-images.githubusercontent.com/46154743/181914408-1d3506fd-905a-4460-b1d3-df14ac948d4a.png)
 
-discord channel:
+- discord channel:
 
 ![image](https://user-images.githubusercontent.com/46154743/181914451-abbdcac5-fce1-4143-9685-d5d915327325.png)
 
@@ -40,11 +40,11 @@ discord channel:
 
 3. Back to normal chat
 
-mc chat:
+- mc chat:
 
 ![image](https://user-images.githubusercontent.com/46154743/181914575-b0600cd2-4e68-4702-b96f-9855eabbd132.png)
 
-discord channel:
+- discord channel:
 
 ![image](https://user-images.githubusercontent.com/46154743/181914608-b9a7277e-98df-4605-ab12-03c8541f09ce.png)
 
