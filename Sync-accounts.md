@@ -1,6 +1,5 @@
 #  **Sync accounts**
 
-#
 ### Sync your accounts:
 1. Join to minecraft server!
 # 
