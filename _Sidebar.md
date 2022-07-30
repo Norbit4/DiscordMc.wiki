@@ -8,6 +8,7 @@
 ## Modules
 * [Console module][console module]
 * [Info module][info module]
+* [Chat module][chat module]
 
 
 
@@ -17,3 +18,4 @@
 [configuration]: https://github.com/Norbit4/DiscordMc/wiki/Configuration
 [console module]:https://github.com/Norbit4/DiscordMc/wiki/Cosole-module
 [info module]:https://github.com/Norbit4/DiscordMc/wiki/Info-module
+[chat module]:https://github.com/Norbit4/DiscordMc/wiki/Chat-module
