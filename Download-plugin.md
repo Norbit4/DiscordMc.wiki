@@ -11,4 +11,4 @@ How to install a plugin?
 - That's all!
 #
 Server version 1.8-1.19+:
-[Download](link "Click")
+[Download](https://github.com/Norbit4/DiscordMc/releases "Click")
