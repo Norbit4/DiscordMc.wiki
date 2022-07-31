@@ -5,7 +5,7 @@
 1. Enable "discord-console-module" in config.yml
 2. Paste channel id to "channel-console-id"
 
-- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#channel-id "Click") 
+- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#id "Click") 
 
 
 >note: Remember to restrict access to this channel! Anyone can use commands on it!
