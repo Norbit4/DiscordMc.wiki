@@ -29,15 +29,24 @@
 - click "reset token"
 - copy token
 - paste token in config "bot-token"
-### Channel id
+### Id
 1. Active "Developer Mode" **Settings>Advanced**
 
 ![image](https://user-images.githubusercontent.com/46154743/181643680-e19d9aef-9e76-4f20-801a-e754d5dc5f78.png)
 
 #
-2. **Right click on the channel>Copy ID**
+
+_channel id:_
+
+- **Right click on the Channel>Copy ID**
 
 ![image](https://user-images.githubusercontent.com/46154743/181643920-8283a215-666e-4bdd-b266-cf7d7cba1f44.png)
+
+_server id:_
+
+- **Right click on the Server>Copy ID**
+
+![image](https://user-images.githubusercontent.com/46154743/182026573-f6224304-6e41-459b-ba0c-bfd477c2f2f5.png)
 
 #
 3. Paste copied ID to config
