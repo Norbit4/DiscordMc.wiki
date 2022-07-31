@@ -5,7 +5,7 @@
 1. Enable "discord-chat-module:" in config.yml
 2. Paste channel id to "channel-chat-id"
 
-- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#channel-id "Click") 
+- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#id "Click") 
 
 #
 ### How works this module?
