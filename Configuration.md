@@ -1,6 +1,6 @@
 #  **Configuration**
 
-### Bot Token
+## Bot Token
 1. Go to https://discord.com/developers/
 # 
 2. Create New Application
@@ -29,7 +29,8 @@
 - click "reset token"
 - copy token
 - paste token in config "bot-token"
-### Id
+#
+## Id
 1. Active "Developer Mode" **Settings>Advanced**
 
 ![image](https://user-images.githubusercontent.com/46154743/181643680-e19d9aef-9e76-4f20-801a-e754d5dc5f78.png)
