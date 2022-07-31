@@ -5,7 +5,7 @@
 1. Enable "discord-info-module" in config.yml
 2. Paste channel id to "channel-info-id"
 
-- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#channel-id "Click") 
+- How to get channel id? [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Configuration#id "Click") 
 
 
 >note: Remember to block sending messages on this channel!
