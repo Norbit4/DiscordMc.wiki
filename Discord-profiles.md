@@ -1,5 +1,6 @@
 #  **Discord profiles**
-Profiles only work for synced users!
+>note: Profiles only work for synced users!
+[Sync accounts](https://github.com/Norbit4/DiscordMc/wiki/Sync-accounts "Click")
 #
 ### How works profiles?
 
