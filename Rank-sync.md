@@ -21,9 +21,9 @@ sync-roles:
 
 ```
 sync-roles:
-  - 'rank.default:923255726261875745'
-  - 'rank.vip:723255796651075710'
   - 'rank.owner:823275796260875763'
+  - 'rank.vip:723255796651075710'
+  - 'rank.default:923255726261875745'
 ```
 
 - Add custom permission to your permission plugin
@@ -33,3 +33,22 @@ sync-roles:
 If this option is enable: The minecraft username is set for the discord user
 
 - **That's all!**
+
+>note: if player has 2 permission, plugin sync the rank in top the list!
+>
+>***ex:***
+>
+> ***config.yml:***
+>
+>sync-roles:
+>  - 'rank.owner:823275796260875763'
+>  - 'rank.vip:723255796651075710'
+>  - 'rank.default:923255726261875745'
+>
+>
+>***player has permissions:***
+> - rank.owner
+> - rank.vip
+>
+> The rank to be added: **Owner**
+>
