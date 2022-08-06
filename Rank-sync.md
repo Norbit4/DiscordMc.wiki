@@ -1,4 +1,4 @@
-#  **How to enable rank sync?**
+#  **Rank sync**
 
 How to enable rank sync?
 
