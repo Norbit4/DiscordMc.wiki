@@ -4,6 +4,7 @@
 * [Download][download]
 * [Configuration][configuration]
 * [Rank sync][rank sync]
+* [Permissions][permissions]
 ## Sync
 * [Sync accounts][sync accounts]
 * [Discord profiles][discord profiles]
@@ -22,3 +23,4 @@
 [chat module]:https://github.com/Norbit4/DiscordMc/wiki/Chat-module
 [discord profiles]:https://github.com/Norbit4/DiscordMc/wiki/Discord-profiles
 [rank sync]:https://github.com/Norbit4/DiscordMc/wiki/Rank-sync
+[permissions]:https://github.com/Norbit4/DiscordMc/wiki/Permissions
