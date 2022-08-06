@@ -3,6 +3,7 @@
 ## How to start?
 * [Download][download]
 * [Configuration][configuration]
+* [Rank sync][rank sync]
 ## Sync
 * [Sync accounts][sync accounts]
 * [Discord profiles][discord profiles]
@@ -10,7 +11,6 @@
 * [Console module][console module]
 * [Info module][info module]
 * [Chat module][chat module]
-
 
 
 [home]: https://github.com/Norbit4/DiscordMc/wiki
@@ -21,3 +21,4 @@
 [info module]:https://github.com/Norbit4/DiscordMc/wiki/Info-module
 [chat module]:https://github.com/Norbit4/DiscordMc/wiki/Chat-module
 [discord profiles]:https://github.com/Norbit4/DiscordMc/wiki/Discord-profiles
+[rank sync]:https://github.com/Norbit4/DiscordMc/wiki/Rank-sync
