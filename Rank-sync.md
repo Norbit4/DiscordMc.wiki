@@ -3,7 +3,12 @@
 How to enable rank sync?
 
 1. Set **"sync-rank-enable"** to **true**
-2. Add new rank to **"sync roles"**:
+2. Set the bot above the ranks, the bot cannot add ranks to users that are lower in the hierarchy than its rank:
+
+![image](https://user-images.githubusercontent.com/46154743/187050234-8e501eec-0606-412f-a552-84f1e8d028d3.png)
+
+
+3. Add new rank to **"sync roles"**:
 
 - Copy id rank
 
@@ -29,6 +34,7 @@ sync-roles:
 - Add custom permission to your permission plugin
 
 - ***[Optional]*** Set **"sync-name"** to **true**
+>note: nick sync does not work for the server owner, it is specific to discord servers!
 
 If this option is enable: The minecraft username is set for the discord user
 
