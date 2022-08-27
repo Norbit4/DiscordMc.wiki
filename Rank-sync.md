@@ -34,7 +34,7 @@ sync-roles:
 - Add custom permission to your permission plugin
 
 - ***[Optional]*** Set **"sync-name"** to **true**
->note: nick sync does not work for the server owner, it is specific to discord servers!
+>note: nick sync does not work for the discord server owner, it is specific to discord servers!
 
 If this option is enable: The minecraft username is set for the discord user
 
