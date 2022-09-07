@@ -5,22 +5,24 @@
 # 
 2. Create New Application
 
-![](https://i.imgur.com/o5vBu2A.png)
+
+<img src="https://i.imgur.com/o5vBu2A.png" width="350"/>
+
 # 
 3. Add new bot 
 
-![](https://i.imgur.com/Ct5MlDQ.png)
+<img src="https://user-images.githubusercontent.com/46154743/188939595-ded79d77-69f7-4145-89a2-3348622312db.gif" width="750"/>
+
 # 
 4. Configure join link
 
-![](https://i.imgur.com/jTgaQTJ.png)
+<img src="https://user-images.githubusercontent.com/46154743/188940457-19ef01ec-2710-40fb-b25e-380d99326d5a.gif" width="750"/>
+
 # 
 5. Copy link and add bot to server
 
-![](https://i.imgur.com/uH22h0v.png)
+<img src="https://user-images.githubusercontent.com/46154743/188940457-19ef01ec-2710-40fb-b25e-380d99326d5a.gif" width="750"/>
 
-
-![image](https://user-images.githubusercontent.com/46154743/181642508-49cc4a1f-8619-4a7b-8e7d-525701dc55f3.png)
 # 
 6. Copy bot token
 
