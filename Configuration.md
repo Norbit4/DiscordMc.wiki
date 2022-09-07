@@ -21,7 +21,7 @@
 # 
 5. Copy link and add bot to server
 
-<img src="https://user-images.githubusercontent.com/46154743/188940457-19ef01ec-2710-40fb-b25e-380d99326d5a.gif" width="750"/>
+<img src="https://user-images.githubusercontent.com/46154743/188941903-83349c86-ef73-4421-9e77-33f3a713f6b9.gif" width="750"/>
 
 # 
 6. Copy bot token
