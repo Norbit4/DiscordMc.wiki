@@ -33,21 +33,21 @@
 ## Id
 1. Active "Developer Mode" **Settings>Advanced**
 
-![image](https://user-images.githubusercontent.com/46154743/181643680-e19d9aef-9e76-4f20-801a-e754d5dc5f78.png)
+<img src="https://user-images.githubusercontent.com/46154743/188927925-72cdbc1e-5196-4d7d-84a2-b68e61300afe.gif" width="700"/>
 
 #
-
-_channel id:_
-
-- **Right click on the Channel>Copy ID**
-
-![image](https://user-images.githubusercontent.com/46154743/181643920-8283a215-666e-4bdd-b266-cf7d7cba1f44.png)
 
 _server id:_
 
 - **Right click on the Server>Copy ID**
 
-![image](https://user-images.githubusercontent.com/46154743/182026573-f6224304-6e41-459b-ba0c-bfd477c2f2f5.png)
+<img src="https://user-images.githubusercontent.com/46154743/188925511-2428b747-f751-467f-b74e-e97569d18be4.gif" width="170"/>
+
+_channel id:_
+
+- **Right click on the Channel>Copy ID**
+
+<img src="https://user-images.githubusercontent.com/46154743/188925263-551c1cff-fc2a-4afd-bfe5-2c84d9c74bd6.gif" width="170"/>
 
 #
 3. Paste copied ID to config
