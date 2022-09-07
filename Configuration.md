@@ -26,7 +26,7 @@
 # 
 6. Copy bot token
 
-![image](https://user-images.githubusercontent.com/46154743/181642980-78f87b0a-b9c7-4b7e-8806-94300c28655c.png)
+<img src="https://user-images.githubusercontent.com/46154743/188942962-0f259b4b-d403-4006-a87f-d7d50fd78e76.gif" width="750"/>
 
 - click "reset token"
 - copy token
