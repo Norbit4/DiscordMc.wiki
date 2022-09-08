@@ -1,5 +1,6 @@
 ## DiscordMc
 * [Home][home]
+* [Clear config][config]
 ## How to start?
 * [Download][download]
 * [Configuration][configuration]
@@ -13,7 +14,7 @@
 * [Info module][info module]
 * [Chat module][chat module]
 
-
+[config]: https://github.com/Norbit4/DiscordMc/blob/master/src/main/resources/config.yml
 [home]: https://github.com/Norbit4/DiscordMc/wiki
 [download]: https://github.com/Norbit4/DiscordMc/wiki/Download-plugin
 [sync accounts]: https://github.com/Norbit4/DiscordMc/wiki/Sync-accounts
