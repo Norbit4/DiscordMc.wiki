@@ -20,7 +20,7 @@ when user is offline in minecraft server:
 #
 ### Configuration
 You can change the information displayed in config:
-```
+```yml
 embed-profile:
   - 'nick://{NICK}'
   - 'user:// {USER}'
