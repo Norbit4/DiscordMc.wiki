@@ -6,6 +6,7 @@
 * [Configuration][configuration]
 * [Rank sync][rank sync]
 * [Permissions][permissions]
+* [PlaceholderAPI][placeholderapi]
 ## Sync
 * [Sync accounts][sync accounts]
 * [Discord profiles][discord profiles]
@@ -25,3 +26,4 @@
 [discord profiles]:https://github.com/Norbit4/DiscordMc/wiki/Discord-profiles
 [rank sync]:https://github.com/Norbit4/DiscordMc/wiki/Rank-sync
 [permissions]:https://github.com/Norbit4/DiscordMc/wiki/Permissions
+[placeholderapi]: https://github.com/Norbit4/DiscordMc/wiki/PlaceholderApi-support
