@@ -17,14 +17,14 @@ How to enable rank sync?
 - Add id to **"sync-roles"** and add custom permission
 
 
-```
+```yml
 sync-roles:
   - 'custom-rank-permission:copied-rank-id'
 ```
 
 - ***example:***
 
-```
+```yml
 sync-roles:
   - 'rank.owner:823275796260875763'
   - 'rank.vip:723255796651075710'
