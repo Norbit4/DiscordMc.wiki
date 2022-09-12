@@ -47,3 +47,5 @@ placeholders:
 | {Z}  |  Online |
 
 ***New placeholders coming soon!***
+
+[PlaceholderAPI support](https://github.com/Norbit4/DiscordMc/wiki/PlaceholderApi-support "Click")
