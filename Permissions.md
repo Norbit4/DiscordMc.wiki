@@ -15,12 +15,18 @@
 **/discordmc syncclear** - clear your sync
 
 *perm: discordmc.syncclear*
+
 #
 
 **/discordmc rankreload** - reload synced rank
 
 *perm: discordmc.rankreload*
+
+> note: ⚠️ This command is under testing, it may not work correctly!
 #
 **/discordmc reload** - reload config.yml
 
 *perm: discordmc.reload*
+> note: ⚠️ This command is under testing, it may not work correctly!
+>
+>recommended: To reset, start & stop server!
