@@ -34,4 +34,5 @@ embed-info:
 
 
 ```
-- Restart server
+- Restart server 
+> note: ⚠️ stop & start, dont use **/reload** cmd!
