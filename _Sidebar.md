@@ -5,7 +5,7 @@
 * [Download][download]
 * [Configuration][configuration]
 * [Rank sync][rank sync]
-* [Permissions][permissions]
+* [Commands & Permissions][permissions]
 * [PlaceholderAPI][placeholderapi]
 ## Sync
 * [Sync accounts][sync accounts]
