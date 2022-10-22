@@ -17,6 +17,7 @@ channels type:
 - **mc** - normal minecraft chat
 - **dc** - you can read messages from discord channel and write messages to discord channel
 
+*commands permissions:* [Click here!](https://github.com/Norbit4/DiscordMc/wiki/Permissions "Click") 
 #
 How to send a message to discord channel?
 
