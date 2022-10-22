@@ -10,7 +10,7 @@
 #
 ### How works this module?
 
-command: **/discordmc chat** [channel]
+command: **/discordmc channel** [channel]
 
 channels type:
 
@@ -20,7 +20,7 @@ channels type:
 #
 How to send a message to discord channel?
 
-1. Type ***/discordmc*** chat dc
+1. Type ***/discordmc*** channel dc
 
 ![image](https://user-images.githubusercontent.com/46154743/181914223-adde4bb6-0fa7-4a13-b031-e3b698e6e9b6.png)
 
