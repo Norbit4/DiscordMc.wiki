@@ -1,5 +1,3 @@
-#  **Rank sync**
-
 How to enable rank sync?
 
 1. Set **"sync-rank-enable"** to **true**
