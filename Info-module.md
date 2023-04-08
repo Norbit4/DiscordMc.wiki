@@ -1,5 +1,3 @@
-#  **Info module**
-
 ### How to setup this module?
 
 1. Enable "discord-info-module" in config.yml
