@@ -14,6 +14,8 @@
 * [Console module][console module]
 * [Info module][info module]
 * [Chat module][chat module]
+## API
+[DiscordMc API][api]
 
 [config]: https://github.com/Norbit4/DiscordMc/blob/master/src/main/resources/config.yml
 [home]: https://github.com/Norbit4/DiscordMc/wiki
@@ -27,3 +29,4 @@
 [rank sync]:https://github.com/Norbit4/DiscordMc/wiki/Rank-sync
 [permissions]:https://github.com/Norbit4/DiscordMc/wiki/Permissions
 [placeholderapi]: https://github.com/Norbit4/DiscordMc/wiki/PlaceholderApi-support
+[api]: https://github.com/Norbit4/DiscordMc/wiki/API
