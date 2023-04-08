@@ -1,13 +1,20 @@
 #  **PlaceholderApi**
 
->support ver: 2.11.2+
-
-**How to add PlaceholderApi to config?**
+**How to add PlaceholderApi?**
 
 - Download the plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/ "Click")
 - Drop the plugin into the plugins folder
 
 #
+
+**Placeholders that DiscordMc adds**
+| Placeholder  | Display |
+| ------------- | ------------- |
+| %discordmc_user_dc_name%  |  discord name |
+| %discordmc_user_is_sync%  |  user sync info |
+| %discordmc_user_full_dc_name%  |  discord name with # numbers |
+
+**Placeholders in config**
 
 - Install PlaceholderApi module
 
