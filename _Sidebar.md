@@ -15,7 +15,7 @@
 * [Info module][info module]
 * [Chat module][chat module]
 ## API
-[DiscordMc API][api]
+* [DiscordMc API][api]
 
 [config]: https://github.com/Norbit4/DiscordMc/blob/master/src/main/resources/config.yml
 [home]: https://github.com/Norbit4/DiscordMc/wiki
