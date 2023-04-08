@@ -1,5 +1,3 @@
-#  **PlaceholderApi**
-
 **How to add PlaceholderApi?**
 
 - Download the plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/ "Click")
