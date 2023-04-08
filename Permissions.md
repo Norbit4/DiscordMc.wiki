@@ -22,7 +22,7 @@
 
 *perm: discordmc.rankreload*
 
-> note: ⚠️ This command is under testing, it may not work correctly!
+> note: ⚠️ The ranks of synchronized users who are online on the server reset automatically every 30 minutes!
 #
 **/discordmc reload** - reload config.yml
 
