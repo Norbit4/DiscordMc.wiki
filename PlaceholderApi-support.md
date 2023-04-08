@@ -37,7 +37,7 @@ embed-info:
   # 'TITLE//DESC'
   - 'Online://{SERVER_ONLINE}/{SERVER_MAX_PLAYERS}'
   - 'Up Time:// {SERVER_TIME}'
-  - 'Tps:// %server_tps%' #<-THIS
+  - 'Tps:// %server_tps%' 
 
 
 ```
