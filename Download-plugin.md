@@ -1,4 +1,4 @@
-**How to install a plugin?**
+### How to install a plugin?
 
 - Download the plugin from the link below
 - Drop the plugin into the plugins folder
