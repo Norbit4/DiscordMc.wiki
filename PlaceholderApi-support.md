@@ -11,7 +11,7 @@
 | Placeholder  | Display |
 | ------------- | ------------- |
 | %discordmc_user_dc_name%  |  discord name |
-| %discordmc_user_is_sync%  |  user sync info |
+| %discordmc_user_is_sync%  |  is user sync info |
 | %discordmc_user_full_dc_name%  |  discord name with # numbers |
 
 **Placeholders in config**
