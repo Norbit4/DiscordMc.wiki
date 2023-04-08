@@ -1,5 +1,3 @@
-#  **Permissions**
-
 **/discordmc** - display all commands
 #
 **/discordmc sync** - accept sync accounts
