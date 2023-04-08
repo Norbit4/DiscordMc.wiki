@@ -1,4 +1,4 @@
-How to enable rank sync?
+**How to enable rank sync?**
 
 1. Set **"sync-rank-enable"** to **true**
 2. Set the bot above the ranks, the bot cannot add ranks to users that are lower in the hierarchy than its rank:
