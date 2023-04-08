@@ -58,3 +58,5 @@ If this option is enable: The minecraft username is set for the discord user
 >
 > The rank to be added: **Owner**
 >
+
+**The ranks of synchronized users who are online on the server reset automatically every 30 minutes!**
