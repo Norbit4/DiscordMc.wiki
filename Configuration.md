@@ -1,5 +1,3 @@
-#  **Configuration**
-
 ## Bot Token
 1. Go to https://discord.com/developers/
 # 
