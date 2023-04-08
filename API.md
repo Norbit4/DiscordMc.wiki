@@ -1,4 +1,4 @@
-How to start?
+### How to start?
 
 [![](https://jitpack.io/v/Norbit4/DiscordMc.svg)](https://jitpack.io/#Norbit4/DiscordMc)
 
