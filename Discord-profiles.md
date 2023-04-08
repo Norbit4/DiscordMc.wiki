@@ -1,8 +1,6 @@
-#  **Discord profiles**
+### How works profiles?
 >note: Profiles only work for synced users!
 [Sync accounts](https://github.com/Norbit4/DiscordMc/wiki/Sync-accounts "Click")
-#
-### How works profiles?
 
 command: /profile [mention]
 
@@ -15,9 +13,6 @@ when user is online in minecraft server:
 when user is offline in minecraft server:
 
 ![image](https://user-images.githubusercontent.com/46154743/230742599-e3ce666c-d03b-45e6-a297-d71f41f5a717.png)
-
-
->note: You may notice that some values ​​are displayed depending on the player's status!
 #
 ### Configuration
 You can change the information displayed in config:
