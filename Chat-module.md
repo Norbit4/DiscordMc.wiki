@@ -1,5 +1,3 @@
-#  **Chat module**
-
 ### How to setup this module?
 
 1. Enable "discord-chat-module:" in config.yml
