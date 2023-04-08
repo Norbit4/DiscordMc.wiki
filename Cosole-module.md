@@ -1,5 +1,3 @@
-#  **Console module**
-
 ### How to setup this module?
 
 1. Enable "discord-console-module" in config.yml
