@@ -10,42 +10,35 @@ command: /profile [mention]
 
 when user is online in minecraft server:
 
-![image](https://user-images.githubusercontent.com/46154743/181915185-7357f1db-4af4-42f8-acc2-7b40833731d3.png)
+![image](https://user-images.githubusercontent.com/46154743/230742586-5a20d102-bcdf-4ce2-919f-538856fa94e6.png)
 
 when user is offline in minecraft server:
 
-![image](https://user-images.githubusercontent.com/46154743/181915209-b0103ecc-d7e8-4319-a0d0-5d7af10b6bf3.png)
+![image](https://user-images.githubusercontent.com/46154743/230742599-e3ce666c-d03b-45e6-a297-d71f41f5a717.png)
+
 
 >note: You may notice that some values ​​are displayed depending on the player's status!
 #
 ### Configuration
 You can change the information displayed in config:
 ```yml
-embed-profile:
-  - 'nick://{NICK}'
-  - 'user:// {USER}'
-  - 'status:// {STATUS}'
-  - 'world:// {WORLD}'
-  - 'loc:// X: {X} Y: {Y} Z: {Z}'
-  - 'namemc:// {NAME_MC}'
+embed-profile-title: 'Profile'
+
+embed-profile-online:
+  # 'TITLE//DESC'
+  - 'nick:// %player_name%'
+  - 'status:// Online'
+  - 'world:// %player_world%'
+  - 'loc:// X: %player_x% Y: %player_y% Z: %player_z%'
+
+embed-profile-offline:
+  # 'TITLE//DESC'
+  - 'nick:// %player_name%'
+  - 'status:// Offline'
 ```
 
 > note: use "//" to separate lines -> line title//line description
 
-placeholders:
->note: some placeholders are only displayed when the player is online!
-
-| Placeholder  | Display |
-| ------------- | ------------- |
-| {NICK}  |  Always |
-| {USER}  | Always  |
-| {STATUS}  |  Always |
-| {NAME_MC}  | Always  |
-| {WORLD}  |  Online |
-| {X}  |  Online |
-| {Y}  |  Online |
-| {Z}  |  Online |
-
-***New placeholders coming soon!***
+To use placeholders you need install PlaceholderAPI
 
 [PlaceholderAPI support](https://github.com/Norbit4/DiscordMc/wiki/PlaceholderApi-support "Click")
