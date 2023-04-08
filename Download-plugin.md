@@ -1,5 +1,3 @@
-#  **Download**
-
 **How to install a plugin?**
 
 - Download the plugin from the link below
