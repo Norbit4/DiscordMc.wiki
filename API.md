@@ -1,5 +1,6 @@
-
 How to start?
+
+[![](https://jitpack.io/v/Norbit4/DiscordMc.svg)](https://jitpack.io/#Norbit4/DiscordMc)
 
 **Gradle**
 ```gradle
@@ -47,16 +48,16 @@ depend:
 
 ```java
 
-//get player by UUID
-DiscordPlayer discordPlayer = DiscordMcAPI.getDiscordPlayer(player.getUniqueId());
 
-boolean sync = discordPlayer.isSync(); //discord name -> ex: BORBI
+DiscordPlayer discordPlayer = DiscordMcAPI.getDiscordPlayer(player.getUniqueId()); //get player by playerUUID
 
-String discordName = discordPlayer.getDiscordName(); //discord name with # numbers -> ex: BORBI#2685
+boolean sync = discordPlayer.isSync(); //is sync?
 
-String discordFullName = discordPlayer.getDiscordFullName();
+String discordName = discordPlayer.getDiscordName(); //discord name -> ex: BORBI
 
-String discordId = discordPlayer.getDiscordId(); //discord id #
+String discordFullName = discordPlayer.getDiscordFullName(); //discord name with # numbers -> ex: BORBI#2685
+
+String discordId = discordPlayer.getDiscordId(); //discord id 
 
 discordPlayer.sendDiscordMessage("Test message"); //send private message in discord
 ```
@@ -65,7 +66,7 @@ discordPlayer.sendDiscordMessage("Test message"); //send private message in disc
 
 ```java
 
-boolean isSync = DiscordMcAPI.playerIsSync(p.getUniqueId());
+boolean isSync = DiscordMcAPI.playerIsSync(player.getUniqueId());
 ```
 
 * *Remove sync:*
