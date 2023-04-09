@@ -1,1 +1,1 @@
-💻 Do you need a minecraft plugin? dc: **BORBI#2685**
+💻 If you have any suggestions/questions/bugs please contact: **BORBI#2685**
