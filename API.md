@@ -75,3 +75,30 @@ boolean isSync = DiscordMcAPI.playerIsSync(player.getUniqueId());
 
 DiscordMcAPI.removeSync(player.getUniqueId());
 ```
+
+**Events**:
+
+```java
+
+public class ExampleListener implements Listener {
+
+    @EventHandler
+    public void onSync(SyncEvent e) {
+        String discordID = e.getDiscordID();
+        UUID playerUUID = e.getPlayerUUID();
+    }
+
+    @EventHandler
+    public void onSyncClear(SyncClearEvent e) {
+        String discordID = e.getDiscordID();
+        UUID playerUUID = e.getPlayerUUID();
+    }
+}
+```
+
+```java
+    @Override
+    public void onEnable() {
+        getServer().getPluginManager().registerEvents(new ExampleListener(), this);
+    }
+```
