@@ -11,7 +11,7 @@ repositories {
 
 ```gradle
 dependencies {
-    implementation 'com.github.Norbit4:DiscordMc:v1.4.0'
+    implementation 'com.github.Norbit4:DiscordMc:v1.4.1'
 }
 ```
 
@@ -28,7 +28,7 @@ dependencies {
 <dependency>
     <groupId>com.github.Norbit4</groupId>
     <artifactId>DiscordMc</artifactId>
-    <version>v1.4.0</version>
+    <version>v1.4.1</version>
 </dependency>
 ```
 
